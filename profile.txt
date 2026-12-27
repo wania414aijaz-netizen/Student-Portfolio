@@ -1,2 +1,4 @@
 Name: Wania Aijaz
 Student Portfolio
+Department: Computer Science
+Semester: 1
